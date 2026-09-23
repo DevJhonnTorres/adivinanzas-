@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockups Tarot Místico</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0718; --bg2:#150d2e; --panel:#1c1338; --line:#3a2a6b;
+    --gold:#e6c476; --gold2:#b8903f; --violet:#8b5cf6; --rose:#e879a6;
+    --text:#efe8ff; --muted:#a99bd1;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#07050f;color:var(--text);font-family:Inter,sans-serif;padding:32px 16px 80px}
+  .intro{max-width:1100px;margin:0 auto 40px}
+  .intro h1{font-family:Cinzel,serif;color:var(--gold);font-size:clamp(24px,4vw,36px)}
+  .intro p{color:var(--muted);margin-top:8px;line-height:1.6}
+  .palette{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  .sw{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+  .sw i{width:22px;height:22px;border-radius:6px;border:1px solid #fff2;display:block}
+
+  .shot{max-width:1100px;margin:0 auto 56px}
+  .label{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
+  .label b{font-family:Cinzel,serif;color:var(--gold);font-size:14px;letter-spacing:2px}
+  .label span{color:var(--muted);font-size:14px}
+  .browser{border:1px solid #2a2144;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px #0008}
+  .bar{background:#1a1530;padding:10px 14px;display:flex;align-items:center;gap:8px}
+  .bar i{width:11px;height:11px;border-radius:50%;background:#3b3358}
+  .bar .url{margin-left:12px;background:#0e0b1c;color:var(--muted);font-size:12px;padding:5px 12px;border-radius:6px;flex:1;max-width:420px}
+  .screen{position:relative;overflow:hidden;
+    background:radial-gradient(ellipse at 50% -10%,#3b1f78 0%,transparent 55%),
+               radial-gradient(ellipse at 90% 100%,#4a1847 0%,transparent 45%),var(--bg);
+    padding:28px clamp(16px,4vw,48px) 48px}
+  .stars{position:absolute;inset:0;pointer-events:none;opacity:.7;
+    background-image:radial-gradient(1px 1px at 10% 20%,#fff,transparent),radial-gradient(1px 1px at 30% 70%,#fff,transparent),
+    radial-gradient(1.5px 1.5px at 60% 30%,#fff,transparent),radial-gradient(1px 1px at 80% 60%,#fff,transparent),
+    radial-gradient(1px 1px at 45% 85%,#fff,transparent),radial-gradient(1.5px 1.5px at 90% 15%,#fff,transparent),
+    radial-gradient(1px 1px at 20% 50%,#fff,transparent),radial-gradient(1px 1px at 70% 90%,#fff,transparent)}
+  .rel{position:relative}
+
+  /* nav */
+  nav{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:40px}
+  .logo{font-family:Cinzel,serif;color:var(--gold);font-size:20px;letter-spacing:2px;white-space:nowrap}
+  .links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+  .links a{color:inherit;text-decoration:none}
+  .btn{display:inline-block;border:none;cursor:pointer;font:600 14px Inter,sans-serif;padding:12px 22px;border-radius:999px;
+    background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1b1030;box-shadow:0 0 24px #e6c47655}
+  .btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold2);box-shadow:none}
+  .btn.wa{background:#25d366;color:#062;box-shadow:0 0 24px #25d36644}
+
+  h2.big{font-family:Cinzel,serif;font-size:clamp(28px,5vw,52px);line-height:1.1;text-align:center}
+  h2.big em{font-style:normal;color:var(--gold)}
+  .sub{font-family:"Cormorant Garamond",serif;font-size:clamp(18px,2.4vw,22px);color:var(--muted);text-align:center;max-width:620px;margin:14px auto 0}
+  .center{text-align:center}
+
+  /* cards */
+  .card{width:110px;aspect-ratio:2/3.3;border-radius:10px;flex:none;position:relative}
+  .back{background:
+      radial-gradient(circle at 50% 50%,transparent 22%,#0000 23%),
+      repeating-linear-gradient(45deg,#2a1a5e 0 6px,#23164f 6px 12px);
+    border:2px solid var(--gold2);box-shadow:0 8px 20px #0009, inset 0 0 0 5px #1a1038, inset 0 0 0 6px #e6c47666}
+  .back::after{content:"✦";position:absolute;inset:0;display:grid;place-items:center;color:var(--gold);font-size:28px;text-shadow:0 0 12px var(--gold)}
+  .face{background:linear-gradient(180deg,#fbf3dc,#ecd9a8);border:2px solid var(--gold2);color:#3a2458;
+    display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:8px 6px;box-shadow:0 8px 30px #e6c47633}
+  .face .n{font:700 11px Cinzel,serif}
+  .face .sym{font-size:44px;line-height:1}
+  .face .t{font:700 10px Cinzel,serif;letter-spacing:1px;text-align:center}
+  .face.rev .sym{transform:rotate(180deg)}
+
+  /* hero */
+  .hero-cards{display:flex;justify-content:center;margin:40px 0 10px;height:200px}
+  .hero-cards .card{width:120px;margin:0 -18px}
+
+  /* features */
+  .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:44px}
+  .tile{background:#ffffff08;border:1px solid var(--line);border-radius:14px;padding:18px}
+  .tile .ic{font-size:26px}
+  .tile h4{font-family:Cinzel,serif;color:var(--gold);margin:8px 0 6px;font-size:15px}
+  .tile p{color:var(--muted);font-size:13px;line-height:1.5}
+
+  /* step 1 */
+  .steps{display:flex;justify-content:center;gap:10px;margin-bottom:28px;flex-wrap:wrap}
+  .step{font-size:12px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+  .step.on{border-color:var(--gold);color:var(--gold);background:#e6c47614}
+  .field{max-width:640px;margin:26px auto 0}
+  .field label{font-size:13px;color:var(--muted)}
+  .input{margin-top:8px;background:#0006;border:1px solid var(--line);border-radius:12px;padding:16px;
+    font-family:"Cormorant Garamond",serif;font-size:20px;color:var(--text)}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .chip{font-size:12px;padding:6px 12px;border-radius:999px;background:#ffffff0d;color:var(--muted)}
+  .spreads{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;max-width:820px;margin:28px auto 0}
+  .spread{border:1px solid var(--line);border-radius:14px;padding:16px;background:#ffffff06}
+  .spread.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 0 30px #e6c47622}
+  .spread .mini{display:flex;gap:4px;margin-bottom:10px;height:34px;align-items:center}
+  .spread .mini i{width:18px;height:28px;border-radius:3px;background:#3a2a6b;border:1px solid var(--gold2)}
+  .spread h5{font-family:Cinzel,serif;font-size:14px}
+  .spread p{font-size:12px;color:var(--muted);margin-top:4px}
+  .toggles{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:22px;font-size:13px;color:var(--muted)}
+  .tg{display:flex;align-items:center;gap:8px}
+  .tg i{width:34px;height:18px;border-radius:9px;background:#3a2a6b;position:relative}
+  .tg i::after{content:"";position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#bbb}
+  .tg.on i{background:var(--violet)} .tg.on i::after{left:18px;background:#fff}
+
+  /* step 2 fan */
+  .slots{display:flex;justify-content:center;gap:18px;margin:10px 0 30px;flex-wrap:wrap}
+  .slot{width:100px;aspect-ratio:2/3.3;border:1.5px dashed var(--gold2);border-radius:10px;display:grid;place-items:center;
+    color:var(--muted);font-size:12px;text-align:center;padding:6px}
+  .slot.filled{border:none;padding:0}
+  .slot.filled .card{width:100px}
+  .fan{position:relative;height:250px;max-width:820px;margin:0 auto;overflow:hidden}
+  .fan .card{position:absolute;left:50%;top:40px;width:78px;transform-origin:50% 320%;transition:transform .25s}
+  .fan .card.lift{filter:drop-shadow(0 0 14px var(--gold))}
+  .hint{text-align:center;color:var(--muted);font-size:13px;margin-top:18px}
+
+  /* step 3 reveal */
+  .reveal{display:flex;justify-content:center;gap:clamp(12px,3vw,36px);flex-wrap:wrap;margin-top:10px}
+  .pos{text-align:center}
+  .pos .card{width:clamp(110px,14vw,150px);margin:0 auto}
+  .pos .face .sym{font-size:clamp(44px,6vw,62px)}
+  .pos small{display:block;margin-top:10px;color:var(--gold);font:600 12px Cinzel,serif;letter-spacing:2px}
+  .pos span{font-size:12px;color:var(--muted)}
+  .flipdemo{perspective:800px;cursor:pointer}
+  .flipdemo .inner{position:relative;width:100%;height:100%;transition:transform .8s;transform-style:preserve-3d}
+  .flipdemo.flipped .inner{transform:rotateY(180deg)}
+  .flipdemo .card{position:absolute;inset:0;width:100%!important;backface-visibility:hidden}
+  .flipdemo .face{transform:rotateY(180deg)}
+
+  /* step 4 reading */
+  .reading{display:grid;grid-template-columns:260px 1fr;gap:28px;max-width:960px;margin:0 auto}
+  @media(max-width:760px){.reading{grid-template-columns:1fr}.links{display:none}}
+  .side{background:#ffffff08;border:1px solid var(--line);border-radius:14px;padding:18px;align-self:start}
+  .side .q{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;margin-top:6px}
+  .side .row{display:flex;gap:6px;margin-top:14px}
+  .side .row .card{width:60px}
+  .side .row .face .sym{font-size:24px}
+  .side .row .face .t{font-size:6px}
+  .side .row .face .n{font-size:8px}
+  .text{background:#0005;border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,28px)}
+  .text h3{font-family:Cinzel,serif;color:var(--gold);font-size:18px;margin:18px 0 6px}
+  .text h3:first-child{margin-top:0}
+  .text p{font-family:"Cormorant Garamond",serif;font-size:19px;line-height:1.55;color:#ddd3f5}
+  .kw{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+  .kw span{font-size:11px;padding:3px 10px;border-radius:999px;background:#8b5cf622;color:#c9b5ff}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+
+  /* consult */
+  .readers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:32px}
+  .reader{background:#ffffff08;border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center}
+  .av{width:84px;height:84px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:36px;
+    background:radial-gradient(circle at 30% 30%,#a78bfa,#4c1d95);border:2px solid var(--gold)}
+  .reader h4{font-family:Cinzel,serif;color:var(--gold)}
+  .reader p{color:var(--muted);font-size:13px;margin:6px 0 14px}
+  .price{font-family:Cinzel,serif;font-size:22px;margin-bottom:14px}
+  .price small{font-family:Inter;font-size:12px;color:var(--muted)}
+  .daily{display:flex;align-items:center;gap:24px;flex-wrap:wrap;justify-content:center;margin-top:40px;
+    background:linear-gradient(135deg,#3b1f78aa,#4a1847aa);border:1px solid var(--line);border-radius:18px;padding:24px}
+  .daily .card{width:90px}
+  .daily h4{font-family:Cinzel,serif;color:var(--gold);font-size:18px}
+  .daily p{color:var(--muted);font-size:14px;max-width:420px;margin-top:6px}
+  footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="intro">
+  <h1>✦ Mockups: Tarot Místico</h1>
+  <p>Propuesta visual de la página, inspirada en el flujo de <b>tarotap.com</b>: el usuario hace su pregunta, baraja, elige sus cartas del abanico, las ve voltearse y recibe su lectura. Al final hay una sección para agendar una consulta personal por WhatsApp (para monetizar el servicio esotérico).<br>
+  Son 6 pantallas. En la pantalla 4 puedes tocar las cartas para voltearlas.</p>
+  <div class="palette">
+    <div class="sw"><i style="background:#0b0718"></i>Noche</div>
+    <div class="sw"><i style="background:#3b1f78"></i>Violeta místico</div>
+    <div class="sw"><i style="background:#e6c476"></i>Oro</div>
+    <div class="sw"><i style="background:#e879a6"></i>Rosa lunar</div>
+    <div class="sw"><i style="background:#fbf3dc"></i>Pergamino</div>
+    <div class="sw" style="margin-left:8px">Tipografías: <b style="font-family:Cinzel;color:#e6c476">&nbsp;Cinzel</b>&nbsp;/&nbsp;<i style="font-family:'Cormorant Garamond';font-size:15px;width:auto;height:auto;border:0">Cormorant</i>&nbsp;/ Inter</div>
+  </div>
+</div>
+
+<!-- 1. HOME -->
+<section class="shot">
+  <div class="label"><b>01 · INICIO</b><span>Portada con llamado a la acción</span></div>
+  <div class="browser"><div class="bar"><i></i><i></i><i></i><div class="url">tarotmistico.com</div></div>
+  <div class="screen"><div class="stars"></div><div class="rel">
+    <nav><div class="logo">☾ TAROT MÍSTICO</div>
+      <div class="links"><a>Tirar cartas</a><a>Carta del día</a><a>Significados</a><a>Consulta personal</a></div>
+      <span class="btn ghost">Iniciar sesión</span></nav>
+    <h2 class="big">El universo tiene<br><em>un mensaje para ti</em></h2>
+    <p class="sub">Concentra tu energía, haz tu pregunta y deja que las cartas del tarot iluminen tu camino. Lectura gratuita al instante.</p>
+    <div class="hero-cards">
+      <div class="card back" style="transform:rotate(-14deg) translateY(20px)"></div>
+      <div class="card back" style="transform:rotate(-5deg)"></div>
+      <div class="card face" style="transform:translateY(-12px);z-index:2"><span class="n">XVII</span><span class="sym">★</span><span class="t">LA ESTRELLA</span></div>
+      <div class="card back" style="transform:rotate(5deg)"></div>
+      <div class="card back" style="transform:rotate(14deg) translateY(20px)"></div>
+    </div>
+    <div class="center" style="margin-top:24px"><span class="btn">✦ Tirar mis cartas gratis</span></div>
+    <div class="grid3">
+      <div class="tile"><div class="ic">🔮</div><h4>78 cartas</h4><p>Arcanos mayores y menores, con cartas al derecho e invertidas.</p></div>
+      <div class="tile"><div class="ic">🌙</div><h4>Tiradas clásicas</h4><p>Una carta, pasado-presente-futuro, amor, Cruz Celta.</p></div>
+      <div class="tile"><div class="ic">✨</div><h4>Lectura al instante</h4><p>Interpretación personalizada según tu pregunta.</p></div>
+      <div class="tile"><div class="ic">💬</div><h4>Tarotista real</h4><p>Agenda una consulta privada por WhatsApp.</p></div>
+    </div>
+  </div></div></div>
+</section>
+
+<!-- 2. PREGUNTA + TIRADA -->
+<section class="shot">
+  <div class="label"><b>02 · TU PREGUNTA</b><span>Escribir la pregunta y elegir el tipo de tirada</span></div>
+  <div class="browser"><div class="bar"><i></i><i></i><i></i><div class="url">tarotmistico.com/tirar-cartas</div></div>
+  <div class="screen"><div class="stars"></div><div class="rel">
+    <div class="steps"><span class="step on">1 · Pregunta</span><span class="step">2 · Elige tus cartas</span><span class="step">3 · Revelación</span><span class="step">4 · Lectura</span></div>
+    <h2 class="big" style="font-size:clamp(24px,4vw,38px)">¿Qué quieres <em>preguntarle</em> al tarot?</h2>
+    <div class="field">
+      <label>Tu pregunta (opcional)</label>
+      <div class="input">¿Qué me depara el amor en los próximos meses?<span style="color:var(--gold)">|</span></div>
+      <div class="chips"><span class="chip">💖 Amor</span><span class="chip">💼 Trabajo</span><span class="chip">💰 Dinero</span><span class="chip">🌿 Salud</span><span class="chip">🧭 Decisión</span></div>
+    </div>
+    <div class="spreads">
+      <div class="spread"><div class="mini"><i></i></div><h5>Una carta</h5><p>Respuesta rápida · sí o no</p></div>
+      <div class="spread on"><div class="mini"><i></i><i></i><i></i></div><h5>Pasado · Presente · Futuro</h5><p>3 cartas · la más popular</p></div>
+      <div class="spread"><div class="mini"><i></i><i style="transform:translateY(-8px)"></i><i></i><i style="transform:translateY(-8px)"></i><i></i></div><h5>Tirada del amor</h5><p>5 cartas</p></div>
+      <div class="spread"><div class="mini"><i></i><i></i><i style="transform:rotate(90deg)"></i><i></i><i></i></div><h5>Cruz Celta</h5><p>10 cartas · lectura profunda</p></div>
+    </div>
+    <div class="toggles">
+      <span class="tg on"><i></i>Cartas invertidas</span>
+      <span class="tg"><i></i>Solo arcanos mayores</span>
+      <span class="tg on"><i></i>Voltear una por una</span>
+    </div>
+    <div class="center" style="margin-top:28px"><span class="btn">Barajar las cartas ✦</span></div>
+  </div></div></div>
+</section>
+
+<!-- 3. ABANICO -->
+<section class="shot">
+  <div class="label"><b>03 · ELIGE TUS CARTAS</b><span>El mazo se baraja y se abre en abanico; el usuario toca 3 cartas</span></div>
+  <div class="browser"><div class="bar"><i></i><i></i><i></i><div class="url">tarotmistico.com/tirar-cartas</div></div>
+  <div class="screen"><div class="stars"></div><div class="rel">
+    <div class="steps"><span class="step">1 · Pregunta</span><span class="step on">2 · Elige tus cartas</span><span class="step">3 · Revelación</span><span class="step">4 · Lectura</span></div>
+    <p class="sub" style="margin-bottom:20px">Respira profundo, piensa en tu pregunta y elige <b style="color:var(--gold)">3 cartas</b> guiado por tu intuición.</p>
+    <div class="slots">
+      <div class="slot filled"><div class="card back"></div></div>
+      <div class="slot filled"><div class="card back"></div></div>
+      <div class="slot">Futuro<br>(elige 1 más)</div>
+    </div>
+    <div class="fan" id="fan"></div>
+    <p class="hint">2 de 3 cartas elegidas · <a style="color:var(--gold)">↻ Volver a barajar</a></p>
+  </div></div></div>
+</section>
+
+<!-- 4. REVELACIÓN -->
+<section class="shot">
+  <div class="label"><b>04 · REVELACIÓN</b><span>Las cartas se voltean con animación (toca las cartas)</span></div>
+  <div class="browser"><div class="bar"><i></i><i></i><i></i><div class="url">tarotmistico.com/tirar-cartas</div></div>
+  <div class="screen"><div class="stars"></div><div class="rel">
+    <div class="steps"><span class="step">1 · Pregunta</span><span class="step">2 · Elige tus cartas</span><span class="step on">3 · Revelación</span><span class="step">4 · Lectura</span></div>
+    <h2 class="big" style="font-size:clamp(22px,3.5vw,34px);margin-bottom:28px">Tus cartas han hablado</h2>
+    <div class="reveal">
+      <div class="pos"><div class="card flipdemo flipped" style="width:clamp(110px,14vw,150px)"><div class="inner"><div class="card back"></div><div class="card face"><span class="n">VI</span><span class="sym">♡</span><span class="t">LOS ENAMORADOS</span></div></div></div><small>PASADO</small><span>Los Enamorados</span></div>
+      <div class="pos"><div class="card flipdemo flipped" style="width:clamp(110px,14vw,150px)"><div class="inner"><div class="card back"></div><div class="card face rev"><span class="n">XVIII</span><span class="sym">☾</span><span class="t">LA LUNA</span></div></div></div><small>PRESENTE</small><span>La Luna · invertida</span></div>
+      <div class="pos"><div class="card flipdemo" style="width:clamp(110px,14vw,150px)"><div class="inner"><div class="card back"></div><div class="card face"><span class="n">XIX</span><span class="sym">☀</span><span class="t">EL SOL</span></div></div></div><small>FUTURO</small><span>Toca para revelar</span></div>
+    </div>
+    <div class="center" style="margin-top:34px"><span class="btn">Ver mi lectura ✦</span></div>
+  </div></div></div>
+</section>
+
+<!-- 5. LECTURA -->
+<section class="shot">
+  <div class="label"><b>05 · TU LECTURA</b><span>Interpretación de cada carta + mensaje general</span></div>
+  <div class="browser"><div class="bar"><i></i><i></i><i></i><div class="url">tarotmistico.com/lectura</div></div>
+  <div class="screen"><div class="stars"></div><div class="rel">
+    <div class="steps"><span class="step">1 · Pregunta</span><span class="step">2 · Elige tus cartas</span><span class="step">3 · Revelación</span><span class="step on">4 · Lectura</span></div>
+    <div class="reading">
+      <aside class="side">
+        <label style="font-size:12px;color:var(--muted)">TU PREGUNTA</label>
+        <div class="q">“¿Qué me depara el amor en los próximos meses?”</div>
+        <div class="row">
+          <div class="card face"><span class="n">VI</span><span class="sym">♡</span><span class="t">ENAMORADOS</span></div>
+          <div class="card face rev"><span class="n">XVIII</span><span class="sym">☾</span><span class="t">LA LUNA</span></div>
+          <div class="card face"><span class="n">XIX</span><span class="sym">☀</span><span class="t">EL SOL</span></div>
+        </div>
+        <p style="font-size:12px;color:var(--muted);margin-top:14px">Tirada: Pasado · Presente · Futuro<br>23 sep 2026</p>
+      </aside>
+      <article class="text">
+        <h3>Pasado · Los Enamorados</h3>
+        <div class="kw"><span>unión</span><span>elección</span><span>armonía</span></div>
+        <p>Viviste una conexión profunda que marcó tu forma de amar. Hubo una decisión importante del corazón que todavía resuena en ti.</p>
+        <h3>Presente · La Luna (invertida)</h3>
+        <div class="kw"><span>claridad</span><span>miedos que se disipan</span></div>
+        <p>Las dudas y confusiones empiezan a aclararse. Lo que antes parecía incierto ahora se muestra tal como es; confía en tu intuición.</p>
+        <h3>Futuro · El Sol</h3>
+        <div class="kw"><span>alegría</span><span>éxito</span><span>vitalidad</span></div>
+        <p>Se acerca una etapa luminosa. El amor llega con calidez y sinceridad; es un momento para mostrarte tal como eres.</p>
+        <h3>✦ Mensaje de las cartas</h3>
+        <p>Dejas atrás la incertidumbre y caminas hacia una relación llena de luz. Suelta el pasado con gratitud y abre tu corazón.</p>
+        <div class="actions">
+          <span class="btn">↻ Nueva tirada</span>
+          <span class="btn ghost">⤴ Compartir</span>
+          <span class="btn wa">💬 Profundizar con un tarotista</span>
+        </div>
+      </article>
+    </div>
+  </div></div></div>
+</section>
+
+<!-- 6. CONSULTA -->
+<section class="shot">
+  <div class="label"><b>06 · CONSULTA PERSONAL</b><span>Sección para vender consultas privadas + carta del día</span></div>
+  <div class="browser"><div class="bar"><i></i><i></i><i></i><div class="url">tarotmistico.com/consulta</div></div>
+  <div class="screen"><div class="stars"></div><div class="rel">
+    <h2 class="big" style="font-size:clamp(24px,4vw,40px)">Consulta con un <em>tarotista</em></h2>
+    <p class="sub">Una lectura privada, profunda y personalizada, por videollamada o chat.</p>
+    <div class="readers">
+      <div class="reader"><div class="av">🌙</div><h4>Lectura Express</h4><p>1 pregunta · 15 min por chat</p><div class="price">$25.000 <small>COP</small></div><span class="btn wa">Agendar por WhatsApp</span></div>
+      <div class="reader" style="border-color:var(--gold)"><div class="av">🔮</div><h4>Lectura Completa</h4><p>Amor, trabajo y dinero · 45 min</p><div class="price">$60.000 <small>COP</small></div><span class="btn wa">Agendar por WhatsApp</span></div>
+      <div class="reader"><div class="av">✨</div><h4>Limpieza energética</h4><p>Ritual + lectura de seguimiento</p><div class="price">$90.000 <small>COP</small></div><span class="btn wa">Agendar por WhatsApp</span></div>
+    </div>
+    <div class="daily">
+      <div class="card face"><span class="n">III</span><span class="sym">♛</span><span class="t">LA EMPERATRIZ</span></div>
+      <div><h4>Tu carta del día</h4><p>La Emperatriz te invita a cuidar de ti y a crear. Hoy es un buen día para empezar algo nuevo con amor.</p>
+      <span class="btn ghost" style="margin-top:12px">Ver horóscopo de hoy</span></div>
+    </div>
+    <footer><span>☾ Tarot Místico © 2026 · Solo con fines de entretenimiento</span><span>Instagram · Facebook · TikTok · WhatsApp</span></footer>
+  </div></div></div>
+</section>
+
+<script>
+  // abanico de cartas
+  const fan=document.getElementById('fan'), n=21;
+  for(let i=0;i<n;i++){
+    const c=document.createElement('div');
+    const a=(i-(n-1)/2)*5.2;
+    c.className='card back'+(i===13?' lift':'');
+    c.style.transform=`translateX(-50%) rotate(${a}deg)`+(i===13?' translateY(-26px)':'');
+    fan.appendChild(c);
+  }
+  document.querySelectorAll('.flipdemo').forEach(el=>el.addEventListener('click',()=>{
+    el.classList.toggle('flipped');
+    const s=el.parentElement.querySelector('span');
+    if(s && s.textContent==='Toca para revelar') s.textContent='El Sol';
+  }));
+</script>
+</body>
+</html>
