@@ -160,14 +160,39 @@
   .daily h4{font-family:Cinzel,serif;color:var(--gold);font-size:18px}
   .daily p{color:var(--muted);font-size:14px;max-width:420px;margin-top:6px}
   footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--muted)}
+
+  .lock{max-width:560px;margin:34px auto 0;text-align:center;background:#0006;border:1px solid var(--gold2);border-radius:18px;padding:24px 20px;box-shadow:0 0 40px #e6c47622}
+  .lock .lk{font-size:28px}
+  .lock h3{font-family:Cinzel,serif;color:var(--gold);font-size:20px;margin:6px 0 8px}
+  .lock p{font-family:"Cormorant Garamond",serif;font-size:19px;line-height:1.5;color:#ddd3f5;margin-bottom:18px}
+  .lock small{display:block;margin-top:12px;color:var(--muted);font-size:12px}
+  .big-wa{font-size:16px;padding:15px 28px}
+  .wa-wrap{display:flex;gap:40px;align-items:center;justify-content:center;flex-wrap:wrap}
+  .phone{width:320px;max-width:100%;border:10px solid #1a1530;border-radius:34px;overflow:hidden;background:#0b141a;box-shadow:0 30px 80px #0008}
+  .wa-top{background:#202c33;display:flex;align-items:center;gap:10px;padding:12px;color:#e9edef;font-size:14px}
+  .wa-top small{display:block;color:#8696a0;font-size:11px}
+  .wa-av{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#a78bfa,#4c1d95);display:grid;place-items:center;color:var(--gold)}
+  .wa-chat{padding:14px 10px;min-height:360px;display:flex;flex-direction:column;gap:10px;background:#0b141a}
+  .bub{max-width:85%;font-size:13px;line-height:1.45;padding:8px 10px 18px;border-radius:8px;position:relative;color:#e9edef}
+  .bub.me{align-self:flex-end;background:#005c4b}
+  .bub.them{align-self:flex-start;background:#202c33}
+  .bub .tm{position:absolute;right:8px;bottom:3px;font-size:10px;color:#ffffff99}
+  .wa-in{display:flex;gap:8px;align-items:center;padding:10px;background:#0b141a}
+  .wa-in span{flex:1;background:#202c33;color:#8696a0;border-radius:20px;padding:9px 14px;font-size:13px}
+  .wa-in i{width:38px;height:38px;border-radius:50%;background:#00a884;display:grid;place-items:center;font-style:normal;color:#fff}
+  .wa-notes{max-width:420px}
+  .wa-notes h4{font-family:Cinzel,serif;color:var(--gold);font-size:18px;margin-bottom:10px}
+  .wa-notes li{color:var(--muted);font-size:14px;line-height:1.55;margin:0 0 10px 18px}
+  .wa-notes b{color:var(--text)}
+  .wa-float{position:absolute;right:18px;bottom:18px;width:52px;height:52px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:24px;box-shadow:0 6px 20px #0008;z-index:3}
 </style>
 </head>
 <body>
 
 <div class="intro">
   <h1>✦ Mockups: Tarot Místico</h1>
-  <p>Propuesta visual de la página, inspirada en el flujo de <b>tarotap.com</b>: el usuario hace su pregunta, baraja, elige sus cartas del abanico, las ve voltearse y recibe su lectura. Al final hay una sección para agendar una consulta personal por WhatsApp (para monetizar el servicio esotérico).<br>
-  Son 6 pantallas. En la pantalla 4 puedes tocar las cartas para voltearlas.</p>
+  <p>Propuesta visual de la página, inspirada en el flujo de <b>tarotap.com</b>: el usuario hace su pregunta, baraja, elige sus cartas del abanico, y las ve voltearse. <b>La página no da ninguna interpretación</b>: para conocer su adivinanza, la persona tiene que escribir al WhatsApp, y allá se cierra la venta.<br>
+  Son 5 pantallas. En la pantalla 4 puedes tocar las cartas para voltearlas.</p>
   <div class="palette">
     <div class="sw"><i style="background:#0b0718"></i>Noche</div>
     <div class="sw"><i style="background:#3b1f78"></i>Violeta místico</div>
@@ -182,12 +207,12 @@
 <section class="shot">
   <div class="label"><b>01 · INICIO</b><span>Portada con llamado a la acción</span></div>
   <div class="browser"><div class="bar"><i></i><i></i><i></i><div class="url">tarotmistico.com</div></div>
-  <div class="screen"><div class="stars"></div><div class="rel">
+  <div class="screen"><div class="stars"></div><div class="wa-float">💬</div><div class="rel">
     <nav><div class="logo">☾ TAROT MÍSTICO</div>
-      <div class="links"><a>Tirar cartas</a><a>Carta del día</a><a>Significados</a><a>Consulta personal</a></div>
-      <span class="btn ghost">Iniciar sesión</span></nav>
+      <div class="links"><a>Tirar cartas</a><a>Cómo funciona</a><a>Testimonios</a></div>
+      <span class="btn wa" style="padding:9px 16px">💬 WhatsApp</span></nav>
     <h2 class="big">El universo tiene<br><em>un mensaje para ti</em></h2>
-    <p class="sub">Concentra tu energía, haz tu pregunta y deja que las cartas del tarot iluminen tu camino. Lectura gratuita al instante.</p>
+    <p class="sub">Concentra tu energía, haz tu pregunta y deja que las cartas del tarot iluminen tu camino. Descubre lo que el destino tiene para ti.</p>
     <div class="hero-cards">
       <div class="card back" style="transform:rotate(-14deg) translateY(20px)"></div>
       <div class="card back" style="transform:rotate(-5deg)"></div>
@@ -199,8 +224,8 @@
     <div class="grid3">
       <div class="tile"><div class="ic">🔮</div><h4>78 cartas</h4><p>Arcanos mayores y menores, con cartas al derecho e invertidas.</p></div>
       <div class="tile"><div class="ic">🌙</div><h4>Tiradas clásicas</h4><p>Una carta, pasado-presente-futuro, amor, Cruz Celta.</p></div>
-      <div class="tile"><div class="ic">✨</div><h4>Lectura al instante</h4><p>Interpretación personalizada según tu pregunta.</p></div>
-      <div class="tile"><div class="ic">💬</div><h4>Tarotista real</h4><p>Agenda una consulta privada por WhatsApp.</p></div>
+      <div class="tile"><div class="ic">✨</div><h4>Tarotista real</h4><p>Una persona de verdad interpreta tus cartas, no una máquina.</p></div>
+      <div class="tile"><div class="ic">💬</div><h4>Por WhatsApp</h4><p>Recibe tu adivinanza directo en tu celular, en privado.</p></div>
     </div>
   </div></div></div>
 </section>
@@ -209,8 +234,8 @@
 <section class="shot">
   <div class="label"><b>02 · TU PREGUNTA</b><span>Escribir la pregunta y elegir el tipo de tirada</span></div>
   <div class="browser"><div class="bar"><i></i><i></i><i></i><div class="url">tarotmistico.com/tirar-cartas</div></div>
-  <div class="screen"><div class="stars"></div><div class="rel">
-    <div class="steps"><span class="step on">1 · Pregunta</span><span class="step">2 · Elige tus cartas</span><span class="step">3 · Revelación</span><span class="step">4 · Lectura</span></div>
+  <div class="screen"><div class="stars"></div><div class="wa-float">💬</div><div class="rel">
+    <div class="steps"><span class="step on">1 · Pregunta</span><span class="step">2 · Elige tus cartas</span><span class="step">3 · Tu adivinanza</span></div>
     <h2 class="big" style="font-size:clamp(24px,4vw,38px)">¿Qué quieres <em>preguntarle</em> al tarot?</h2>
     <div class="field">
       <label>Tu pregunta (opcional)</label>
@@ -236,8 +261,8 @@
 <section class="shot">
   <div class="label"><b>03 · ELIGE TUS CARTAS</b><span>El mazo se baraja y se abre en abanico; el usuario toca 3 cartas</span></div>
   <div class="browser"><div class="bar"><i></i><i></i><i></i><div class="url">tarotmistico.com/tirar-cartas</div></div>
-  <div class="screen"><div class="stars"></div><div class="rel">
-    <div class="steps"><span class="step">1 · Pregunta</span><span class="step on">2 · Elige tus cartas</span><span class="step">3 · Revelación</span><span class="step">4 · Lectura</span></div>
+  <div class="screen"><div class="stars"></div><div class="wa-float">💬</div><div class="rel">
+    <div class="steps"><span class="step">1 · Pregunta</span><span class="step on">2 · Elige tus cartas</span><span class="step">3 · Tu adivinanza</span></div>
     <p class="sub" style="margin-bottom:20px">Respira profundo, piensa en tu pregunta y elige <b style="color:var(--gold)">3 cartas</b> guiado por tu intuición.</p>
     <div class="slots">
       <div class="slot filled"><div class="card back"></div></div>
@@ -251,78 +276,49 @@
 
 <!-- 4. REVELACIÓN -->
 <section class="shot">
-  <div class="label"><b>04 · REVELACIÓN</b><span>Las cartas se voltean con animación (toca las cartas)</span></div>
+  <div class="label"><b>04 · TU ADIVINANZA</b><span>Se voltean las cartas, pero el significado solo se da por WhatsApp (toca las cartas)</span></div>
   <div class="browser"><div class="bar"><i></i><i></i><i></i><div class="url">tarotmistico.com/tirar-cartas</div></div>
-  <div class="screen"><div class="stars"></div><div class="rel">
-    <div class="steps"><span class="step">1 · Pregunta</span><span class="step">2 · Elige tus cartas</span><span class="step on">3 · Revelación</span><span class="step">4 · Lectura</span></div>
+  <div class="screen"><div class="stars"></div><div class="wa-float">💬</div><div class="rel">
+    <div class="steps"><span class="step">1 · Pregunta</span><span class="step">2 · Elige tus cartas</span><span class="step on">3 · Tu adivinanza</span></div>
     <h2 class="big" style="font-size:clamp(22px,3.5vw,34px);margin-bottom:28px">Tus cartas han hablado</h2>
     <div class="reveal">
       <div class="pos"><div class="card flipdemo flipped" style="width:clamp(110px,14vw,150px)"><div class="inner"><div class="card back"></div><div class="card face"><span class="n">VI</span><span class="sym">♡</span><span class="t">LOS ENAMORADOS</span></div></div></div><small>PASADO</small><span>Los Enamorados</span></div>
       <div class="pos"><div class="card flipdemo flipped" style="width:clamp(110px,14vw,150px)"><div class="inner"><div class="card back"></div><div class="card face rev"><span class="n">XVIII</span><span class="sym">☾</span><span class="t">LA LUNA</span></div></div></div><small>PRESENTE</small><span>La Luna · invertida</span></div>
       <div class="pos"><div class="card flipdemo" style="width:clamp(110px,14vw,150px)"><div class="inner"><div class="card back"></div><div class="card face"><span class="n">XIX</span><span class="sym">☀</span><span class="t">EL SOL</span></div></div></div><small>FUTURO</small><span>Toca para revelar</span></div>
     </div>
-    <div class="center" style="margin-top:34px"><span class="btn">Ver mi lectura ✦</span></div>
-  </div></div></div>
-</section>
-
-<!-- 5. LECTURA -->
-<section class="shot">
-  <div class="label"><b>05 · TU LECTURA</b><span>Interpretación de cada carta + mensaje general</span></div>
-  <div class="browser"><div class="bar"><i></i><i></i><i></i><div class="url">tarotmistico.com/lectura</div></div>
-  <div class="screen"><div class="stars"></div><div class="rel">
-    <div class="steps"><span class="step">1 · Pregunta</span><span class="step">2 · Elige tus cartas</span><span class="step">3 · Revelación</span><span class="step on">4 · Lectura</span></div>
-    <div class="reading">
-      <aside class="side">
-        <label style="font-size:12px;color:var(--muted)">TU PREGUNTA</label>
-        <div class="q">“¿Qué me depara el amor en los próximos meses?”</div>
-        <div class="row">
-          <div class="card face"><span class="n">VI</span><span class="sym">♡</span><span class="t">ENAMORADOS</span></div>
-          <div class="card face rev"><span class="n">XVIII</span><span class="sym">☾</span><span class="t">LA LUNA</span></div>
-          <div class="card face"><span class="n">XIX</span><span class="sym">☀</span><span class="t">EL SOL</span></div>
-        </div>
-        <p style="font-size:12px;color:var(--muted);margin-top:14px">Tirada: Pasado · Presente · Futuro<br>23 sep 2026</p>
-      </aside>
-      <article class="text">
-        <h3>Pasado · Los Enamorados</h3>
-        <div class="kw"><span>unión</span><span>elección</span><span>armonía</span></div>
-        <p>Viviste una conexión profunda que marcó tu forma de amar. Hubo una decisión importante del corazón que todavía resuena en ti.</p>
-        <h3>Presente · La Luna (invertida)</h3>
-        <div class="kw"><span>claridad</span><span>miedos que se disipan</span></div>
-        <p>Las dudas y confusiones empiezan a aclararse. Lo que antes parecía incierto ahora se muestra tal como es; confía en tu intuición.</p>
-        <h3>Futuro · El Sol</h3>
-        <div class="kw"><span>alegría</span><span>éxito</span><span>vitalidad</span></div>
-        <p>Se acerca una etapa luminosa. El amor llega con calidez y sinceridad; es un momento para mostrarte tal como eres.</p>
-        <h3>✦ Mensaje de las cartas</h3>
-        <p>Dejas atrás la incertidumbre y caminas hacia una relación llena de luz. Suelta el pasado con gratitud y abre tu corazón.</p>
-        <div class="actions">
-          <span class="btn">↻ Nueva tirada</span>
-          <span class="btn ghost">⤴ Compartir</span>
-          <span class="btn wa">💬 Profundizar con un tarotista</span>
-        </div>
-      </article>
+    <div class="lock">
+      <div class="lk">🔒</div>
+      <h3>Tu adivinanza está lista</h3>
+      <p>Las cartas ya hablaron sobre <i>“¿Qué me depara el amor en los próximos meses?”</i>.<br>Para ver tu adivinanza, <b>escríbeme al WhatsApp</b> y te la revelo en privado.</p>
+      <span class="btn wa big-wa">💬 Ver mi adivinanza por WhatsApp</span>
+      <small>Tu pregunta y tus cartas se envían automáticamente en el mensaje.</small>
     </div>
   </div></div></div>
 </section>
 
-<!-- 6. CONSULTA -->
+<!-- 5. WHATSAPP -->
 <section class="shot">
-  <div class="label"><b>06 · CONSULTA PERSONAL</b><span>Sección para vender consultas privadas + carta del día</span></div>
-  <div class="browser"><div class="bar"><i></i><i></i><i></i><div class="url">tarotmistico.com/consulta</div></div>
-  <div class="screen"><div class="stars"></div><div class="rel">
-    <h2 class="big" style="font-size:clamp(24px,4vw,40px)">Consulta con un <em>tarotista</em></h2>
-    <p class="sub">Una lectura privada, profunda y personalizada, por videollamada o chat.</p>
-    <div class="readers">
-      <div class="reader"><div class="av">🌙</div><h4>Lectura Express</h4><p>1 pregunta · 15 min por chat</p><div class="price">$25.000 <small>COP</small></div><span class="btn wa">Agendar por WhatsApp</span></div>
-      <div class="reader" style="border-color:var(--gold)"><div class="av">🔮</div><h4>Lectura Completa</h4><p>Amor, trabajo y dinero · 45 min</p><div class="price">$60.000 <small>COP</small></div><span class="btn wa">Agendar por WhatsApp</span></div>
-      <div class="reader"><div class="av">✨</div><h4>Limpieza energética</h4><p>Ritual + lectura de seguimiento</p><div class="price">$90.000 <small>COP</small></div><span class="btn wa">Agendar por WhatsApp</span></div>
+  <div class="label"><b>05 · WHATSAPP</b><span>Al tocar el botón se abre WhatsApp con el mensaje ya escrito; tú cierras la venta</span></div>
+  <div class="wa-wrap">
+    <div class="phone">
+      <div class="wa-top"><span>←</span><div class="wa-av">☾</div><div><b>Tarot Místico</b><small>en línea</small></div></div>
+      <div class="wa-chat">
+        <div class="bub me">Hola 🔮 Quiero ver mi adivinanza.<br><br><b>Mi pregunta:</b> ¿Qué me depara el amor en los próximos meses?<br><b>Tirada:</b> Pasado · Presente · Futuro<br><b>Mis cartas:</b><br>1. Los Enamorados<br>2. La Luna (invertida)<br>3. El Sol<span class="tm">10:42 ✓✓</span></div>
+        <div class="bub them">¡Hola! ✨ Qué cartas tan poderosas te salieron. El Sol en tu futuro trae algo muy bonito…<br>Para darte tu lectura completa el valor es de $XX.XXX. ¿Te la hago?<span class="tm">10:44</span></div>
+      </div>
+      <div class="wa-in"><span>Mensaje</span><i>➤</i></div>
     </div>
-    <div class="daily">
-      <div class="card face"><span class="n">III</span><span class="sym">♛</span><span class="t">LA EMPERATRIZ</span></div>
-      <div><h4>Tu carta del día</h4><p>La Emperatriz te invita a cuidar de ti y a crear. Hoy es un buen día para empezar algo nuevo con amor.</p>
-      <span class="btn ghost" style="margin-top:12px">Ver horóscopo de hoy</span></div>
+    <div class="wa-notes">
+      <h4>Por qué funciona</h4>
+      <ul>
+        <li>La persona <b>ya invirtió</b> tiempo y emoción eligiendo sus cartas: quiere saber qué significan.</li>
+        <li>El mensaje llega <b>ya escrito</b> con su pregunta y sus cartas, así tú sabes qué responder sin preguntar nada.</li>
+        <li>Toda la conversación y el cobro pasan <b>por tu WhatsApp</b>.</li>
+        <li>Botón flotante de WhatsApp en todas las pantallas para quien quiera escribir directo.</li>
+      </ul>
     </div>
-    <footer><span>☾ Tarot Místico © 2026 · Solo con fines de entretenimiento</span><span>Instagram · Facebook · TikTok · WhatsApp</span></footer>
-  </div></div></div>
+  </div>
+  <footer style="max-width:1100px;margin:32px auto 0"><span>☾ Tarot Místico © 2026 · Solo con fines de entretenimiento</span><span>Instagram · Facebook · TikTok · WhatsApp</span></footer>
 </section>
 
 <script>
